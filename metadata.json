@@ -1,0 +1,6 @@
+{
+  "name": "PanelForge",
+  "description": "Layout-first comic page editor with polygon panels, slicing, gutters, image placement, lettering balloons, and PNG/PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
